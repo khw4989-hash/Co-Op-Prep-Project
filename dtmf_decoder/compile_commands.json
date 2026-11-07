@@ -1,0 +1,39 @@
+[
+  {
+    "directory": "C:\\Co-Op_Prep_Project\\dtmf_decoder",
+    "arguments": [
+      "C:\\AMDDesignTools\\2026.1\\Vitis\\win64\\tools\\clang-16\\bin\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2026.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\AMDDesignTools\\2026.1\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=main",
+      "-c",
+      "C:\\Co-Op_Prep_Project\\week_2_hls_static_model\\src\\khw4989_proj4_dtmf_reader_modified.c"
+    ],
+    "file": "C:\\Co-Op_Prep_Project\\week_2_hls_static_model\\src\\khw4989_proj4_dtmf_reader_modified.c"
+  },
+  {
+    "directory": "C:\\Co-Op_Prep_Project\\dtmf_decoder",
+    "arguments": [
+      "C:\\AMDDesignTools\\2026.1\\Vitis\\win64\\tools\\clang-16\\bin\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2026.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\AMDDesignTools\\2026.1\\Vitis\\include",
+      "-c",
+      "C:\\Co-Op_Prep_Project\\week_2_hls_static_model\\src\\dtmf_testbench.c"
+    ],
+    "file": "C:\\Co-Op_Prep_Project\\week_2_hls_static_model\\src\\dtmf_testbench.c"
+  },
+  {
+    "directory": "C:\\Co-Op_Prep_Project\\dtmf_decoder",
+    "arguments": [
+      "C:\\AMDDesignTools\\2026.1\\Vitis\\win64\\tools\\clang-16\\bin\\clang++.exe",
+      "--sysroot=C:\\AMDDesignTools\\2026.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\AMDDesignTools\\2026.1\\Vitis\\include",
+      "-c",
+      "C:\\Co-Op_Prep_Project\\week_2_hls_static_model\\src\\khw4989_proj4_dtmf_modified.c"
+    ],
+    "file": "C:\\Co-Op_Prep_Project\\week_2_hls_static_model\\src\\khw4989_proj4_dtmf_modified.c"
+  }
+]

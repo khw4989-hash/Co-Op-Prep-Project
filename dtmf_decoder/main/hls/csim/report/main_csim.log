@@ -1,0 +1,12 @@
+INFO: [SIM 2] *************** CSIM start ***************
+   Compiling ../../../../../week_2_hls_static_model/src/dtmf_testbench.c in debug mode
+   Generating csim.exe
+========================================
+Starting DTMF HLS C Simulation
+========================================
+Generating test file 'custom_dtmf.wav' (Duration: 1.00s, Digits: 154654698465161985494651561589488485415452525285525252566859)...
+
+[Success!] Decoded Phone Number: 154654698465161985494651561589488485415452525285525252566859
+========================================
+INFO: [SIM 1] CSim done with 0 errors.
+INFO: [SIM 3] *************** CSIM finish ***************

@@ -1,0 +1,158 @@
+<ENTRY>
+{
+ "thisFile": "C:/Co-Op_Prep_Project\\dtmf_decoder\\main\\main.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "11/07/26 01:26:14",
+ "timestampMillis": "1794032774307",
+ "buildStep": {
+  "cmdId": "e755c37b-34e6-4d7a-b8c7-2f45fa0d1c34",
+  "name": "vitis-run",
+  "logFile": "C:/Co-Op_Prep_Project\\dtmf_decoder\\main\\logs\\main.steps.log",
+  "commandLine": "C:/AMDDesignTools/2026.1/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config C:\\Co-Op_Prep_Project\\dtmf_decoder\\hls_config.cfg --work_dir main ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "C:\\Co-Op_Prep_Project\\dtmf_decoder\\hls_config.cfg",
+   "--work_dir",
+   "main"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\Co-Op_Prep_Project\\dtmf_decoder"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/07/26 01:26:14",
+ "timestampMillis": "1794032774307",
+ "status": {
+  "cmdId": "e755c37b-34e6-4d7a-b8c7-2f45fa0d1c34",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "11/07/26 01:26:18",
+ "timestampMillis": "1794032778258",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "main",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/Co-Op_Prep_Project\\week_2_hls_static_model\\src\\khw4989_proj4_dtmf_reader.h",
+     "C:/Co-Op_Prep_Project\\week_2_hls_static_model\\src\\khw4989_proj4_dtmf_reader_modified.c",
+     "C:/Co-Op_Prep_Project\\week_2_hls_static_model\\src\\khw4989_proj4_wavefile.h"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2026.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "11/07/26 01:26:18",
+ "timestampMillis": "1794032778259",
+ "buildStep": {
+  "cmdId": "7cbcf888-992a-42b8-9f7e-cf814701abad",
+  "name": "",
+  "logFile": "C:/Co-Op_Prep_Project\\dtmf_decoder\\main\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\Co-Op_Prep_Project\\dtmf_decoder"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/07/26 01:26:18",
+ "timestampMillis": "1794032778259",
+ "status": {
+  "cmdId": "7cbcf888-992a-42b8-9f7e-cf814701abad",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/07/26 01:26:21",
+ "timestampMillis": "1794032781202",
+ "status": {
+  "cmdId": "7cbcf888-992a-42b8-9f7e-cf814701abad",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "11/07/26 01:26:21",
+ "timestampMillis": "1794032781274",
+ "status": {
+  "cmdId": "e755c37b-34e6-4d7a-b8c7-2f45fa0d1c34",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/07/26 01:26:21",
+ "timestampMillis": "1794032781275",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "11/07/26 01:26:21",
+ "timestampMillis": "1794032781275",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

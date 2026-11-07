@@ -1,0 +1,38 @@
+  **** HLS Build v2026.1 6493734
+INFO: [HLS 200-2005] Using work_dir C:/Co-Op_Prep_Project/dtmf_decoder/main 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Co-Op_Prep_Project/dtmf_decoder/main/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/Co-Op_Prep_Project/dtmf_decoder/main'.
+INFO: [HLS 200-2174] Applying component config ini file hls_config.cfg
+INFO: [HLS 200-1465] Applying config ini 'syn.file=../week_2_hls_static_model/src/khw4989_proj4_dtmf_reader.h' from hls_config.cfg(7)
+INFO: [HLS 200-10] Adding design file 'C:/Co-Op_Prep_Project/week_2_hls_static_model/src/khw4989_proj4_dtmf_reader.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=../week_2_hls_static_model/src/khw4989_proj4_dtmf_reader_modified.c' from hls_config.cfg(8)
+INFO: [HLS 200-10] Adding design file 'C:/Co-Op_Prep_Project/week_2_hls_static_model/src/khw4989_proj4_dtmf_reader_modified.c' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=../week_2_hls_static_model/src/khw4989_proj4_wavefile.h' from hls_config.cfg(9)
+INFO: [HLS 200-10] Adding design file 'C:/Co-Op_Prep_Project/week_2_hls_static_model/src/khw4989_proj4_wavefile.h' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=../week_2_hls_static_model/src/dtmf_testbench.c' from hls_config.cfg(10)
+INFO: [HLS 200-10] Adding test bench file 'C:/Co-Op_Prep_Project/week_2_hls_static_model/src/dtmf_testbench.c' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=../week_2_hls_static_model/src/khw4989_proj4_dtmf_modified.c' from hls_config.cfg(11)
+INFO: [HLS 200-10] Adding test bench file 'C:/Co-Op_Prep_Project/week_2_hls_static_model/src/khw4989_proj4_dtmf_modified.c' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=main' from hls_config.cfg(6)
+INFO: [HLS 200-1465] Applying config ini 'part=xc7z020clg400-1' from hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xc7z020-clg400-1'
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from hls_config.cfg(4)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/Co-Op_Prep_Project/dtmf_decoder/main/vitis-comp.json
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [HLS 200-2191] C-Simulation will use clang-16 as the compiler
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../../week_2_hls_static_model/src/khw4989_proj4_dtmf_modified.c in debug mode
+   Compiling ../../../../../week_2_hls_static_model/src/dtmf_testbench.c in debug mode
+   Compiling ../../../../../week_2_hls_static_model/src/khw4989_proj4_dtmf_reader_modified.c in debug mode
+   Generating csim.exe
+========================================
+Starting DTMF HLS C Simulation
+========================================
+Generating test file 'custom_dtmf.wav' (Duration: 0.40s, Digits: 1234567890)...
+
+[Success!] Decoded Phone Number: 2598
+========================================
+INFO: [SIM 211-1] CSim done with 0 errors.
+INFO: [SIM 211-3] *************** CSIM finish ***************
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 2 seconds. Total elapsed time: 4.443 seconds; peak allocated memory: 154.305 MB.
+INFO: [vitis-run 60-791] Total elapsed time: 0h 0m 8s

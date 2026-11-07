@@ -1,0 +1,3 @@
+relativeroot=C:/Co-Op_Prep_Project/dtmf_decoder
+original_argv=--mode hls --csim --config C:\Co-Op_Prep_Project\dtmf_decoder\hls_config.cfg --work_dir main 
+
