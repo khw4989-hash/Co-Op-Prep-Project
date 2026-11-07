@@ -22,109 +22,25 @@
 #define MAX_SAMPLES (44100 * 30) //Assumed max 30 seconds of audio at 44.1kHz
 #define MAX_DIGITS 100 //Assumed max digits of 100
 
-int main(int argc, char* argv[])
+//New top-level function
+int dtmf_decoder_top(int16_t input_samples[MAX_SAMPLES], uint32_t totalSamples, uint32_t sampleRate, char decodedNumber[MAX_DIGITS + 1])
 {
-	//Argument Validation
-	if(argc != 2)
-	{
-		show_reader_usage();
-		return -1;
-	}
-	
-	const char* filename = argv[1];
-	FILE *inFile = NULL;
-	
-	//Opening .wav file
-	inFile = fopen(filename, "rb"); //rb = read binary
-	if(inFile == NULL)
-	{
-		perror("Error opening file");
-		return -1;
-	}
-	
-	//Reading WAV Header
-	WAVEFILE header;
-	
-	//Read the header from the file into struct
-	size_t bytesRead = fread(&header, sizeof(WAVEFILE), 1, inFile);
-	
-	if(bytesRead < 1)
-	{
-		printf("Error: Could not read WAVE header from file. \n");
-		fclose(inFile);
-		return -1;
-	}
-	
-	//Print Header Information
-	printf("\n--- WAV File Header Analysis ---\n");
-	printf("File Name: %s\n", filename);
-	
-	//Print "PCM" if format is 1, otherwise prints the number
-	printf("Audio Format: %s (%u) \n", (header.AudioFormat == PCM_FORMAT) ? "PCM" : "Compressed", header.AudioFormat);
-	
-	printf("Sample Rate: %u Hz\n", header.SampleRate);
-	printf("Number of Channels: %u\n", header.NumChannels);
-	printf("Byte Rate: %u bytes/sec\n", header.ByteRate);
-	printf("Bits per Sample: %u bits\n", header.BitsPerSample);
-	
-	//Calculate total samples
-	uint32_t totalSamples = header.SubChunk2Size / header.BlockAlign;
-	printf("Total Samples: %u\n", totalSamples);
-	printf("Amplitude: %u\n", AMPLITUDE);
-	
-	//Calculate number of digits, on the assumption that tone length is 1 second
-	uint32_t samplesPerDigit = header.SampleRate * 1;
-	uint32_t numDigits = totalSamples / samplesPerDigit;
-	printf("Number of Digits: %u\n", numDigits);
-	printf("----------------------------------\n\n");
-	
-	//Read Sample Data (Static Array version)
-	if(totalSamples > MAX_SAMPLES)
-	{
-		printf("Error: Total samples exceed static buffer limit (%d). \n", MAX_SAMPLES);
-		fclose(inFile);
-		return -1;
-	}
-	
-	int16_t dataSamplesPtr[MAX_SAMPLES];
+    uint32_t samplesPerDigit = sampleRate * 1; // Assuming 1 second per digit
+    uint32_t numDigits = totalSamples / samplesPerDigit;
+    
+    if(numDigits > MAX_DIGITS)
+    {
+        return -1; // Error: Exceeds static digit limit
+    }
 
-	size_t samplesRead = fread(dataSamplesPtr, header.SubChunk2Size, 1, inFile);
-
-	if(samplesRead < 1)
-	{
-		printf("Error: Could not read sample data from file. \n");
-		fclose(inFile);
-		return -1;
-	}
-	
-	printf("Successfully read %u samples into memory. \n", totalSamples);
-	
-	//Decode Tones(Goertzel)
-	if(numDigits > MAX_DIGITS)
-	{
-		printf("Error: Number of digits exceeds static buffer limit (%d).\n", MAX_DIGITS);
-		fclose(inFile);
-		return -1;
-	}
-
-	char decodedNumber[MAX_DIGITS + 1];
-	printf("Decoding phone number... \n");
-	
-	for(uint32_t i = 0; i < numDigits; ++i)
-	{
-		int16_t* currentDigitSamples = dataSamplesPtr + (i * samplesPerDigit);
-		
-		decodedNumber[i] = decode_digit(currentDigitSamples, samplesPerDigit, header.SampleRate);
-	}
-	
-	decodedNumber[numDigits] = '\0'; //Add the null terminator to make it a valid string
-	printf("----------------------------------\n");
-	printf("Decoded Phone Number: %s\n", decodedNumber);
-	printf("----------------------------------\n\n");
-	
-	//Cleanup
-	fclose(inFile);
-	return 0;
+    for(uint32_t i = 0; i < numDigits; ++i)
+    {
+        int16_t* currentDigitSamples = input_samples + (i * samplesPerDigit);
+        decodedNumber[i] = decode_digit(currentDigitSamples, samplesPerDigit, sampleRate);
+    }
+    
+    decodedNumber[numDigits] = '\0'; 
+    return 0;
 }
 
 void show_reader_usage(void)
